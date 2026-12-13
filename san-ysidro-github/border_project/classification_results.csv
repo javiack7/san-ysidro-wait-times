@@ -1,0 +1,4 @@
+model,accuracy,precision,recall,TP,FP,FN,TN
+Logistic regression,0.746,0.811,0.777,980,229,281,520
+Random forest classifier,0.792,0.835,0.833,1051,208,210,541
+Neural network (MLP),0.759,0.829,0.776,979,202,282,547

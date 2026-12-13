@@ -1,0 +1,6 @@
+mode,lane,mean,median,max
+Pedestrian,General,30.7,20.0,240.0
+Pedestrian,Ready,5.1,5.0,140.0
+Vehicle,General,92.9,90.0,260.0
+Vehicle,Ready,71.5,65.0,580.0
+Vehicle,SENTRI,14.6,15.0,155.0

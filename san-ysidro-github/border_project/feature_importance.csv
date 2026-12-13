@@ -1,0 +1,11 @@
+,0
+hour,0.283
+temperature_c,0.28
+month,0.168
+weekday_num,0.164
+is_weekend,0.032
+world_cup,0.023
+us_holiday,0.021
+precip_mm,0.013
+mx_holiday,0.009
+payday,0.007

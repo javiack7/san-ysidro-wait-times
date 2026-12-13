@@ -1,0 +1,5 @@
+cluster,days,avg_daily_wait,most_common_day,pct_weekend,pct_holiday
+1,68,53.2,Friday,21,15
+2,112,77.4,Thursday,1,3
+3,93,107.4,Saturday,73,4
+4,64,132.0,Tuesday,11,5

@@ -1,0 +1,4 @@
+model,MAE (minutes),R2
+Baseline (historical hour-weekday average),31.6,0.365
+Linear regression,32.2,0.288
+Random forest,27.9,0.471
